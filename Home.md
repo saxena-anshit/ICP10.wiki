@@ -17,4 +17,13 @@ This ICP is to run sentimental analysis on movie reviews using nltk and naive ba
 
 ![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/1.JPG)
 
-The split ratio depends on the specific dataset and how we have processed the data. For (80/20)
+The split ratio depends on the specific dataset and how we have processed the data. For (70/30), (80/20) and (90/10) splits we can see that the accuracy is low, which may be because there is not enough dataset for testing. But for (50/50) and (60/40) splits we see that the accuracy is a bit higher as the testing set is larger. This may also happen due to small dataset and also we are training the model only once, we are not using epochs.
+
+2. When we change the reviews, we get the following results:
+
+![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/2.JPG)
+![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/3.JPG)
+![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/4.JPG)
+![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/5.JPG)
+
+
