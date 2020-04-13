@@ -26,4 +26,4 @@ The split ratio depends on the specific dataset and how we have processed the da
 ![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/4.JPG)
 ![](https://github.com/saxena-anshit/ICP10/blob/master/ICP10/5.JPG)
 
-
+As you can see the model predicted 2 cases wrong (2 and 4), because according to the model certain words belong to the positive class even though the review is negative. Also in case 1, we changed the word 'amazing' to 'outstanding' and the probability increased a lot as for the model 'outstanding' carries more weightage as a positive word.
